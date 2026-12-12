@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retromade · Small Mac apps</title>
+  <meta name="description" content="Free, open-source Mac apps by Retromade: Plugin Organizer for FL Studio, Snap Assist, Low Power Bar, ShotBar and BPM Key Finder.">
+  <link rel="icon" href="assets/icon-plugin-organizer.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#apps">Skip to the apps</a>
+
+  <header class="hero">
+    <nav class="topbar" aria-label="Site">
+      <a class="topbar__name" href="#top">Retromade</a>
+      <a href="#apps">Apps</a>
+      <a href="#contributions">Contributions</a>
+      <a href="#support">Support</a>
+      <a href="https://github.com/Retromadee">GitHub</a>
+    </nav>
+
+    <div class="hero__body" id="top">
+      <h1>Small Mac apps for people who make music.</h1>
+      <p class="lede">I'm Retromade, a producer who writes the little tools my own Mac was missing. They're free, open source, and made to run quietly on macOS Sequoia, where I keep my studio.</p>
+    </div>
+
+    <!-- The page's one trick: a menu bar that hides its icons until you rest
+         the pointer on it, the way Hidden Bar's hover to expand works. -->
+    <div class="bigbar-wrap">
+      <div class="bigbar" data-collapsed="true">
+        <div class="bigbar__hidden" id="bigbar-hidden">
+          <a href="#bpm-key-finder" title="BPM Key Finder"><img class="flat" src="assets/icon-bpm-key-finder.png" alt="BPM Key Finder"></a>
+          <a href="#plugin-organizer" title="Plugin Organizer"><img src="assets/icon-plugin-organizer.png" alt="Plugin Organizer"></a>
+          <a href="#snap-assist" title="Snap Assist"><img src="assets/icon-snapassist.png" alt="Snap Assist"></a>
+          <a href="#shotbar" title="ShotBar"><img src="assets/icon-shotbar.png" alt="ShotBar"></a>
+          <a href="#low-power-bar" title="Low Power Bar"><img src="assets/icon-lowpowerbar.png" alt="Low Power Bar"></a>
+        </div>
+        <button class="bigbar__arrow" type="button" aria-controls="bigbar-hidden" aria-expanded="false" aria-label="Show my apps">
+          <svg viewBox="0 0 12 20" aria-hidden="true"><path d="M8.5 4 3 10l5.5 6"/></svg>
+        </button>
+        <span class="bigbar__clock" id="clock" aria-hidden="true"></span>
+      </div>
+      <p class="hint" id="hint">Rest your pointer on the bar. Hover to show is a Hidden Bar feature I helped build.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="apps" class="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">Apps</h2>
+
+      <article class="app app--feature" id="plugin-organizer">
+        <div class="app__head">
+          <img class="app__icon" src="assets/icon-plugin-organizer.png" alt="" width="72" height="72">
+          <div>
+            <h3>Plugin Organizer</h3>
+            <p class="app__what">Sorts FL Studio's plugin list into folders by category and manufacturer, and shows which plugins your songs actually use.</p>
+          </div>
+        </div>
+        <div class="app__body">
+          <ul class="facts">
+            <li>Keeps the folders you made yourself and only adds what's missing.</li>
+            <li>Reads FL Studio, Pro Tools, Logic and Ableton projects to show where each plugin is used.</li>
+            <li>Shows how much space each plugin takes, so you know what's worth removing.</li>
+            <li>Anything it removes goes to the Trash, and it updates itself in one click.</li>
+          </ul>
+          <p class="needs">macOS 13 or later.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Retromadee/plugin-organizer/releases/latest">Download</a>
+            <a href="https://github.com/Retromadee/plugin-organizer/blob/main/docs/MANUAL.md">Read the manual</a>
+            <a href="https://github.com/Retromadee/plugin-organizer">Source code</a>
+          </p>
+        </div>
+        <figure class="app__shot">
+          <img src="assets/shot-plugin-organizer.jpg" alt="Plugin Organizer's window, listing effects sorted into category and manufacturer folders." width="1400" height="826" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="app app--feature" id="snap-assist">
+        <div class="app__head">
+          <img class="app__icon" src="assets/icon-snapassist.png" alt="" width="72" height="72">
+          <div>
+            <h3>Snap Assist</h3>
+            <p class="app__what">Windows-style window snapping for the Mac. Drag a window to an edge, then pick which window fills the other half.</p>
+          </div>
+        </div>
+        <div class="app__body">
+          <ul class="facts">
+            <li>Drag to a side for halves, to a corner for quarters, or to the top to fill the screen.</li>
+            <li>Works alongside Rectangle, Magnet, keyboard shortcuts and macOS tiling.</li>
+            <li>Pull a snapped window away and it goes back to its old size.</li>
+          </ul>
+          <p class="needs">macOS 15 or later. In English and Italian.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Retromadee/snap-assist/releases/latest">Download</a>
+            <a href="https://github.com/Retromadee/snap-assist">Source code</a>
+          </p>
+          <pre class="brew"><code>brew install --cask retromadee/tap/snap-assist</code></pre>
+        </div>
+        <figure class="app__shot">
+          <img src="assets/shot-snapassist.jpg" alt="Snap Assist's picker: one window snapped to the left half, the other open windows shown as thumbnails on the right." width="1400" height="879" loading="lazy">
+        </figure>
+      </article>
+
+      <div class="small-apps">
+        <article class="app" id="low-power-bar">
+          <img class="app__icon" src="assets/icon-lowpowerbar.png" alt="" width="56" height="56">
+          <h3>Low Power Bar</h3>
+          <p class="app__what">Your battery level and a Low Power Mode switch in one menu bar icon, so it can replace the system battery icon.</p>
+          <p class="needs">For macOS 13 Ventura to 15.0 Sequoia, which have no quick Low Power Mode switch.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Retromadee/LowPowerBar/releases/latest">Download</a>
+            <a href="https://github.com/Retromadee/LowPowerBar">Source code</a>
+          </p>
+          <pre class="brew"><code>brew tap retromadee/lowpowerbar https://github.com/Retromadee/LowPowerBar
+brew install --cask retromadee/lowpowerbar/lowpowerbar</code></pre>
+        </article>
+
+        <article class="app" id="shotbar">
+          <img class="app__icon" src="assets/icon-shotbar.png" alt="" width="56" height="56">
+          <h3>ShotBar</h3>
+          <p class="app__what">One click in the menu bar takes a screenshot, instead of pressing ⌘⌃⇧4. Right-click for window, full screen, timer and where to save.</p>
+          <p class="needs">For macOS 13 Ventura to 15 Sequoia, which have no screenshot button for the menu bar.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Retromadee/ShotBar/releases/latest">Download</a>
+            <a href="https://github.com/Retromadee/ShotBar">Source code</a>
+          </p>
+          <pre class="brew"><code>brew tap retromadee/shotbar https://github.com/Retromadee/ShotBar
+brew install --cask retromadee/shotbar/shotbar</code></pre>
+        </article>
+
+        <article class="app" id="bpm-key-finder">
+          <img class="app__icon app__icon--flat" src="assets/icon-bpm-key-finder.png" alt="" width="56" height="56">
+          <h3>BPM Key Finder</h3>
+          <p class="app__what">Drop a track on the menu bar icon to get its tempo and musical key. Reads MP3, WAV, AIFF, M4A and OGG.</p>
+          <p class="needs">macOS 10.15 or later. Nothing else to install.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Retromadee/bpm-key-finder/releases/latest">Download</a>
+            <a href="https://github.com/Retromadee/bpm-key-finder">Source code</a>
+          </p>
+        </article>
+      </div>
+
+      <p class="unsigned">The apps aren't notarized by Apple yet. The first time you open one, go to System Settings › Privacy &amp; Security and click Open Anyway. Installing with Homebrew skips that step.</p>
+    </section>
+
+    <section id="contributions" class="contrib" aria-labelledby="contrib-title">
+      <h2 id="contrib-title">Contributions</h2>
+      <p class="section-lede">Work I've done on other people's open-source projects, and what I built on top of them.</p>
+
+      <article class="story">
+        <h3>Hidden Bar: instant hover to show</h3>
+        <p class="story__where">A pull request to <a href="https://github.com/consolelabs/hidden">consolelabs/hidden</a>, the menu bar organizer I use every day. <a href="https://github.com/consolelabs/hidden/pull/641">Pull request #641</a>, in review.</p>
+        <p>Resting the pointer on the menu bar was slow to show hidden icons, and did nothing at all over Hidden Bar's own arrow. The app only listened for mouse moves over other apps' windows, so I added a listener for its own, kept the timer running while menus are open, and cut the default wait from half a second to 0.3.</p>
+        <ul class="facts">
+          <li>A new "Wait before showing" setting, from Instantly to one second.</li>
+          <li>A new "Hide when the pointer leaves the menu bar" switch that waits while an icon's menu is open.</li>
+          <li>Both settings translated into all 15 of the app's languages, with tests.</li>
+        </ul>
+      </article>
+
+      <article class="story">
+        <h3>Snap Assist: from a picker to full window snapping</h3>
+        <p class="story__where">Started from <a href="https://github.com/hellomoto8999/snap-assist">Francesco Racano's Snap Assist</a> 1.3.1 (MIT license), which showed a window picker after you snapped with another tool. I've kept building it as my own app.</p>
+        <ul class="facts">
+          <li>Drag-to-edge snapping with a live preview: halves, corner quarters, top to fill.</li>
+          <li>Windows go back to their old size when you pull them out of a snap, whatever snapped them.</li>
+          <li>Snap modes you can choose, instant pairing, and Windows-style layout icons.</li>
+          <li>Idle CPU down from about 3.5% to 1.2%.</li>
+          <li>Universal builds, a DMG, a Homebrew cask, and updates inside the app that keep your permissions.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="support" class="support" aria-labelledby="support-title">
+      <h2 id="support-title">Support</h2>
+      <div class="support__body">
+        <p>Every app here is free and stays free. Nothing that makes them work will ever sit behind a payment.</p>
+        <p>Plugin Organizer will get optional extras for $1 to $5: themes, skins and small touches to how it looks. They're a way to say thanks and to keep the apps coming.</p>
+        <p class="support__status" id="support-status">Support options aren't open yet. Until then, a star on GitHub or a bug report helps the most.</p>
+        <p class="links" id="support-links">
+          <a class="button" href="https://github.com/Retromadee/plugin-organizer/issues/new">Report a Plugin Organizer bug</a>
+          <a href="https://github.com/Retromadee">Follow on GitHub</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Made by Retromade. Each app's source code is on <a href="https://github.com/Retromadee">GitHub</a>. This site doesn't track you.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
