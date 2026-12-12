@@ -161,9 +161,9 @@ section > h2 { margin-bottom: 2.25rem; }
   box-shadow: 0 1px 0 rgba(26, 33, 48, 0.06), 0 18px 40px -18px rgba(26, 33, 48, 0.45);
 }
 
-/* The three menu bar apps: lighter, side by side, no panel. */
+/* The small menu bar apps: lighter, side by side, no panel. */
 .small-apps {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.5rem, 3vw, 2.5rem);
   padding-top: 1.5rem;
 }
@@ -171,6 +171,7 @@ section > h2 { margin-bottom: 2.25rem; }
 .small-apps .app__icon { width: 56px; height: 56px; }
 .small-apps .app__icon--flat { padding: 7px; }
 .small-apps .brew { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.75rem; }
+.app--feature .brew { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .unsigned { max-width: var(--measure); color: var(--graphite); font-size: 0.95rem; margin-top: 2.5rem; }
 
